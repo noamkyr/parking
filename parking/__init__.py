@@ -1,7 +1,7 @@
 """What parking costs."""
 
 FREE_MINUTES = 15
-PER_HOUR = 7
+PER_HOUR = 6
 DAY = 48
 
 
