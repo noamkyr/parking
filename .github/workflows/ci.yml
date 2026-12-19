@@ -1,19 +1,19 @@
 name: ci
 on:
   push:
-    banches: [main]
+    branches: [main]
 
-pemissions:
-  contents: ead
+permissions:
+  contents: read
 
 jobs:
   test:
-    uns-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-vesion: "3.13"
-      - un: pip install - equiements.txt - equiements-dev.txt
-      - un: uff check .
-      - un: pytest
+          python-version: "3.13"
+      - run: pip install -r requirements.txt -r requirements-dev.txt
+      - run: ruff check .
+      - run: pytest
